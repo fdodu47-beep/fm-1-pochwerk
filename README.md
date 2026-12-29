@@ -62,10 +62,13 @@ Alle Änderungen: [CHANGELOG.md](CHANGELOG.md).
 | [Acid](demos/04-acid.mp3) | ACID BASS, SQUELCH, mit Cutoff- und Resonanzfahrt | 132 |
 | [Bässe](demos/05-baesse.mp3) | SEQ BASS, SYNC BASS, FM BASS, DUB SUB | 122 |
 | [Melodien](demos/06-melodien.mp3) | MUSIC BOX, KALIMBA, PENTA PLUCK, WHISTLE | 112 |
-| [Effekte](demos/07-effekte.mp3) | CUTOFF FM, WATER DROPS, ROBOT TALK, RADIO, CHAOS | 104 |
+| [Klangeffekte](demos/07-effekte.mp3) | CUTOFF FM, WATER DROPS, ROBOT TALK, RADIO, CHAOS | 104 |
 | [Mehrspur](demos/08-mehrspur.mp3) | BREAKBEAT, SHAKER, ACID BASS und PENTA PLUCK, einzeln aufgenommen und gemischt | 126 |
+| [Sequencer](demos/09-sequencer.mp3) | BREAKBEAT, PENTA PLUCK | 120 |
+| [Morph](demos/10-morph.mp3) | ACID BASS zu KALIMBA und zurück | 116 |
+| [Effekt-Rundgang](demos/11-effekt-rundgang.mp3) | DUB STAB | 118 |
 
-Aufgenommen im Host-Simulator, der dieselbe `pochwerk.c` rechnet wie der FM-1, ohne Effekte; nur der Pegel ist angehoben.
+Aufgenommen im Host-Simulator, der dieselbe `pochwerk.c` rechnet wie der FM-1, in Stereo und mit seinen eigenen Effekten; nur der Pegel ist angepasst.
 `tools/demos.py` erzeugt die Aufnahmen neu, [demos/README.md](demos/README.md) beschreibt sie.
 
 ## Die Klangerzeugung
