@@ -1,0 +1,15 @@
+# Pochwerk 0.2: the PATCHBAY page (HOME = 8): kit 2's cables, a new cable 3 (VCO EG > VCO1 CV), its amount, pulled
+100 enc 6 1
+300 btn 8
+400 btn 12
+1000 shot
+1200 enc 0 2
+1300 enc 2 3
+1400 enc 3 8
+1500 enc 4 -10
+2000 shot
+3000 btn 3
+3200 shot
+3500 btn 6
+3800 shot
+4500 end

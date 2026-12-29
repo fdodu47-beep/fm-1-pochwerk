@@ -1,0 +1,28 @@
+# The effects: kit 1 runs, FX twice = DELAY, mix up, SEL = MONO and back, FX = CHORUS, mix up; STOP: the echoes go on
+400 btn 12
+700 btn 2
+800 btn 2
+900 enc 5 20
+905 enc 5 20
+1000 shot
+1500 enc 2 -1
+2000 btn 3
+2300 btn 3
+2500 btn 2
+2600 enc 4 20
+2605 enc 4 10
+2900 shot
+4000 btn 12
+4600 shot
+5000 btn 2
+5100 enc 4 20
+5300 shot
+5400 btn 12
+6400 btn 12
+6500 btn 2
+6700 enc 2 14
+7000 btn 8
+7100 btn 8
+7200 enc 3 20
+7600 shot
+10000 end

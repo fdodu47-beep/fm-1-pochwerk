@@ -1,0 +1,27 @@
+# The sequencer's own pages: SEQ, SEQ = GROOVE (swing, a chance, a ratchet, Euclid 5, rotated), SEQ = CHAIN (kits 1 and 4, twice), PLAY
+100 btn 11
+200 btn 11
+300 enc 2 8
+350 enc 5 -1
+400 enc 3 -4
+450 enc 0 2
+500 enc 4 2
+550 btn 3
+700 shot
+750 btn 7
+900 btn 11
+1000 btn 11
+1100 btn 11
+1300 enc 3 1
+1400 enc 2 1
+1500 enc 3 1
+1600 enc 3 1
+1650 enc 3 1
+1700 enc 3 1
+1750 enc 4 1
+1800 enc 5 1
+2000 btn 12
+4600 shot
+5400 btn 12
+5800 shot
+7000 end
