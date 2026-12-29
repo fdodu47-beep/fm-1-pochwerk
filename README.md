@@ -21,6 +21,11 @@ Plattform von [Felucca](https://github.com/hugelton/Felucca) (Leo Kuroshita, Hü
 [SLOOP](https://github.com/isod89/sloop-fm1) (isod89). Von dort kommen Update-Pfad, USB-Rescue, USB-/TRS-MIDI,
 USB-Audio, MIDI-Clock-Sync und der Host-Simulator.
 
+## Neu in 0.7
+
+- **Eigener Speicherplatz für die Kits:** Pochwerk, Unterwerk und Faltwerk überschreiben sich die Kits nicht mehr, sobald alle
+  drei aktualisiert sind. Vorhandene Kits übernimmt der erste Start.
+
 ## Neu in 0.6
 
 - **Neuer Name:** Aus „FM-1 DFAM“ wird **Pochwerk**, auch am Computer („Pochwerk FM-1“). In der DAW muss das Gerät einmal
@@ -288,7 +293,7 @@ Die Paket-Identität ist `FM-1_94N` (N = Minor-Version). Vor einer Aufnahme in d
 dort noch frei ist, sonst in `tools/build.py` (`BOARD_PREFIX`) ändern.
 
 M-UPGRADE nimmt keine Datei an, deren Nummer schon auf dem Gerät läuft. Testbuilds aus dem Workflow bekommen deshalb
-reihum 946 bis 949 (`--test-build`), lokale Builds ohne Angabe bleiben bei 940.
+reihum 948 oder 949 (`--test-build`), lokale Builds ohne Angabe bleiben bei 940.
 
 ## Lizenz
 

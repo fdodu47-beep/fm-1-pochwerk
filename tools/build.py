@@ -56,15 +56,15 @@ SDK_SHA256 = {
 
 BOARD = "fm1"                       # fm1 (default) or smk37: BOARD env or --board
 BOARD_PREFIX = {"fm1": "FM-1_94", "smk37": "SMK-37 Pro_94"}   # identity: prefix + minor (0: a dev build)
-TEST_DIGITS = "789"                 # --test-build N: the FM-1's last digit, so that two test builds in a row differ (M-UPGRADE
-                                    # refuses the number the FM-1 already runs). Not 0 (local builds), not 1..6 (released: 0.Y is 94Y)
+TEST_DIGITS = "89"                  # --test-build N: the FM-1's last digit, so that two test builds in a row differ (M-UPGRADE
+                                    # refuses the number the FM-1 already runs). Not 0 (local builds), not 1..7 (released: 0.Y is 94Y)
 BOARD_DEFS = {"fm1": [], "smk37": ["-DBOARD_SMK37=1"]}
 MODELS = {"pro": "SMK-37 Pro", "elite": "SMK-37 Elite", "mke": "MKE-P37"}   # smk37: one keyboard, three names
 SCREEN_NAME = "POCHWERK"              # the update loader's screen (FM-1, ldr_screen.c): the name and its colour (RGB565)
 SCREEN_COLOUR = 0xFBE0              # amber, #FF7D00
 PRODUCT = "FM-1_940"                # Pochwerk: 94N (Dinghy is 99N) (OUR_LOADER in the installer wants FM-1_9NN). Your fork: pick your own
 VERSION = None                      # APP_VER for release builds
-TEST_NAME = None                    # and for test builds: "Test 946", what the editor shows
+TEST_NAME = None                    # and for test builds: "Test 948", what the editor shows
 
 
 def toolchain():
@@ -298,7 +298,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--release", metavar="X.Y", help="release build: identity FM-1_94Y, version string X.Y")
     ap.add_argument("--test-build", type=int, metavar="N",
-                    help="test build number N (the workflow's run number): the FM-1's identity FM-1_946..949, by turns")
+                    help="test build number N (the workflow's run number): the FM-1's identity FM-1_948..949, by turns")
     ap.add_argument("--board", choices=sorted(BOARD_PREFIX), default=None,
                     help="target board: fm1 (default) or smk37 (default: $BOARD, else fm1)")
     ap.add_argument("--model", choices=sorted(MODELS), default=None,

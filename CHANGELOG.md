@@ -1,6 +1,6 @@
 # Changelog
 
-## Next
+## 0.7 – 2026-12-29
 
 - **Pochwerk, Unterwerk and Faltwerk no longer overwrite each other's kits**: each has a place of its own in the flash
   (`store.h`). Until now they shared one. The first start takes over what this synth saved there, kits, settings and the working
