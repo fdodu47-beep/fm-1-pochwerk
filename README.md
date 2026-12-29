@@ -201,6 +201,12 @@ Effekte: 75 DELAY TIME, 76 FEEDBACK, 77 TONE, 78 PING PONG, 94 DELAY MIX; 79 CHO
 Ein gespeichertes Kit ersetzt das Werks-Kit auf seinem Platz. Der Arbeitsstand wird außerdem 2 s nach der letzten
 Änderung gesichert, sobald der Sequencer steht und nichts klingt (ein Flash-Löschvorgang unterbricht kurz den Ton).
 
+**Beim Wechsel der Firmware** behalten Pochwerk, Unterwerk und Faltwerk ihre Kits: Jeder Synth hat seinen eigenen Platz im
+Flash. Bis Pochwerk 0.6, Unterwerk 0.5 und Faltwerk 0.4 teilten sie sich einen. Was dort von Pochwerk liegt, übernimmt die
+neue Version beim ersten Start; die Kits der anderen bleiben für diese liegen. Damit nichts mehr überschrieben wird, alle drei
+aktualisieren. Eine ältere Version sieht Kits nicht, die danach gespeichert wurden. Andere FM-1-Firmwares und die
+Original-Firmware können den Platz überschreiben: eigene Kits vorher im Editor als Datei sichern.
+
 ## Am PC bearbeiten
 
 ![Der Editor: Regler, Sequencer, Patchbay und Kits auf einer Seite](docs/web-editor.png)
