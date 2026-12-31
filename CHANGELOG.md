@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **The browser version on a phone or tablet**: dragging an encoder no longer scrolls the page. The finger turns the encoder
+  all the way, not just for the first steps; everywhere else the page scrolls as before.
+
 ## 0.7 – 2026-12-29
 
 - **Pochwerk, Unterwerk and Faltwerk no longer overwrite each other's kits**: each has a place of its own in the flash
